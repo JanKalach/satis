@@ -1,0 +1,42 @@
+{
+    "packages": {
+        "leothemes/panely": [
+            {
+                "name": "leothemes/panely",
+                "version": "dev-master",
+                "version_normalized": "dev-master",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:LeoExpress/phpPkg-theme-panely.git",
+                    "reference": "9b7cdd342ea830abf107733233df53ee32a5595b"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/LeoExpress/phpPkg-theme-panely/zipball/9b7cdd342ea830abf107733233df53ee32a5595b",
+                    "reference": "9b7cdd342ea830abf107733233df53ee32a5595b",
+                    "shasum": ""
+                },
+                "require": {
+                    "frontpack/composer-assets-plugin": "^0.1|^1.0"
+                },
+                "time": "2026-12-08T14:48:13+00:00",
+                "default-branch": true,
+                "type": "library",
+                "autoload": {
+                    "classmap": [
+                        "src/"
+                    ]
+                },
+                "license": [
+                    "MIT"
+                ],
+                "description": "Leo Theme - Panely",
+                "support": {
+                    "source": "https://github.com/LeoExpress/phpPkg-theme-panely/tree/master",
+                    "issues": "https://github.com/LeoExpress/phpPkg-theme-panely/issues"
+                },
+                "published-time": "2026-12-11T14:50:17+00:00"
+            }
+        ]
+    }
+}

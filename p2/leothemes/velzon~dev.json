@@ -1,0 +1,41 @@
+{
+    "packages": {
+        "leothemes/velzon": [
+            {
+                "name": "leothemes/velzon",
+                "version": "dev-master",
+                "version_normalized": "dev-master",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:LeoExpress/phpPkg-theme-velzon.git",
+                    "reference": "7b14e4b94499c0f956b19dd6e1340a393af7ecf1"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/LeoExpress/phpPkg-theme-velzon/zipball/7b14e4b94499c0f956b19dd6e1340a393af7ecf1",
+                    "reference": "7b14e4b94499c0f956b19dd6e1340a393af7ecf1",
+                    "shasum": ""
+                },
+                "require": {
+                    "ext-dom": "*",
+                    "frontpack/composer-assets-plugin": "^0.11"
+                },
+                "time": "2026-12-08T14:48:12+00:00",
+                "default-branch": true,
+                "type": "library",
+                "extra": {
+                    "assets-files": "src/"
+                },
+                "license": [
+                    "MIT"
+                ],
+                "description": "Leo Theme - Velzon",
+                "support": {
+                    "source": "https://github.com/LeoExpress/phpPkg-theme-velzon/tree/master",
+                    "issues": "https://github.com/LeoExpress/phpPkg-theme-velzon/issues"
+                },
+                "published-time": "2026-12-11T14:50:17+00:00"
+            }
+        ]
+    }
+}
