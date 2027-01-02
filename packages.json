@@ -1,0 +1,19 @@
+{
+    "packages": [],
+    "includes": {
+        "include/all$50ad96c13da10dbb528f085e4ebb806c80c2925b.json": {
+            "sha1": "50ad96c13da10dbb528f085e4ebb806c80c2925b"
+        }
+    },
+    "metadata-url": "/satis/p2/%package%.json",
+    "available-packages": [
+        "leo/config",
+        "leo/mail",
+        "leo/model",
+        "leo/security",
+        "leo/utils",
+        "leo/web-project",
+        "leothemes/panely",
+        "leothemes/velzon"
+    ]
+}
